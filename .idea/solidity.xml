@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SoliditySettings">
+    <option name="configPath" value="\\wsl.localhost\Ubuntu-24.04\home\cmc\projects\foundry-course\defi-stablecoin" />
+    <option name="configurationMode" value="MANUAL" />
+    <option name="executablePath" value="$PROJECT_DIR$/../../../.foundry/bin/forge" />
+    <option name="formatterType" value="FOUNDRY" />
+    <option name="testFoundryConfigPath" value="\\wsl.localhost\Ubuntu-24.04\home\cmc\projects\foundry-course\defi-stablecoin" />
+    <option name="testFoundryConfigurationMode" value="MANUAL" />
+    <option name="testFoundryExecutablePath" value="$PROJECT_DIR$/../../../.foundry/bin/forge" />
+  </component>
+</project>
